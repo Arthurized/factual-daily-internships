@@ -32,3 +32,4 @@ One random fact per entry, collected over time.
 - 2026-11-28 17:48 — Odds of being killed by lightening? 1 in 2million/killed in a car crash? 1 in 5,000/killed by falling out of bed? 1 in 2million/killed in a plane crash? 1 in 25 million.
 - 2026-11-28 17:49 — Americans on average eat 18 acres of pizza every day.
 - 2026-11-28 17:52 — The sweat drops drawn in cartoon comic strips are called pleuts.
+- 2026-11-29 14:12 — Hershey`s Kisses are called that because the machine that makes them looks like it`s kissing the conveyor belt.
