@@ -24,12 +24,13 @@ JOBRIGHT = {
 }
 CYBER = re.compile(r"cyber|security|infosec|penetration|soc analyst|threat|vulnerab", re.I)
 ROBOTICS = re.compile(r"robot|autonom|mechatronic|drone|uav|perception|motion planning", re.I)
-# Not Summer 2027: another season, or another year next to "Summer"/"Intern"/"Co-op".
-# A graduation year ("Graduating 2028") is fine.
+# Not Summer 2027: another season, any year before 2027, or a later year next to
+# "Summer"/"Intern"/"Co-op"/"Start". A graduation year ("Graduating 2028") is fine.
 OTHER_TERM = re.compile(
-    r"\b(fall|spring|winter|autumn)\b"
-    r"|\bsummer\W{0,3}'?(?:20)?(?!27)\d\d\b"
-    r"|\b20(?!27)\d\d\W{0,3}(summer|intern|internship|co-?op)\b", re.I)
+    r"\b(fall|spring|winter|autumn)\b"                            # another season
+    r"|\b20(?:[01]\d|2[0-6])\b"                                    # any year before 2027, anywhere
+    r"|\bsummer\W{0,3}(?:'(?!27)\d\d|20(?!27)\d\d)\b"              # Summer 2028 / Summer '28
+    r"|\b20(?!27)\d\d\W{0,3}(summer|intern|internship|co-?op|start)\b", re.I)  # 2028 Intern / 2028 Start
 # Education: a listing is excluded only when it EXPLICITLY says it is for graduate
 # students (e.g. "PhD required", "Ph.D. students", "Currently pursuing a Master's",
 # "graduate students only") and the same sentence offers no Bachelor's/undergrad option.

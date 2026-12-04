@@ -2,7 +2,9 @@ name: Daily log
 
 on:
   schedule:
-    - cron: '23 * * * *'   # every hour; scripts/plan.py decides if this hour commits
+    # GitHub skips many scheduled runs, so ask twice an hour; the first run that
+    # starts each day makes all of that day's commits (scripts/plan.py)
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -13,7 +15,7 @@ concurrency: daily-log
 jobs:
   commit:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 270   # a run can spend up to 4 hours spreading the day's commits
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,7 +47,7 @@ jobs:
             return 1
           }
 
-          # N random moments within the next 55 minutes, before midnight UTC
+          # N random moments within the next 4 hours, before midnight UTC
           OFFSETS=$(python3 scripts/offsets.py "$N")
           echo "Commit offsets (s): $OFFSETS"
           START=$(date +%s); DAY=$(date -u +%F)
