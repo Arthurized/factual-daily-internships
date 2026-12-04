@@ -38,3 +38,4 @@ One random fact per entry, collected over time.
 - 2026-12-01 07:15 — Length of beard an average man would grow if he never shaved 27.5 feet
 - 2026-12-01 07:30 — Frank Lloyd Wright's son invented Lincoln Logs.
 - 2026-12-01 07:58 — The name of the girl on the statue of liberty is Mother of Exiles.
+- 2026-12-04 17:14 — One in eight million people has progeria, a disease that causes people to grow faster than they age.
