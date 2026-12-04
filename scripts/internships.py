@@ -48,6 +48,8 @@ GRAD_REQUIRED = re.compile(
 GRAD_TITLE = re.compile(  # in a job title, any of these is explicit enough
     r"\bph\.?\s?d\b|\bdoctora|\bmasters\b|master['’]s|\bmba\b|\bgraduate\b|[-(]\s*m\.?s\.?\s*\)?\s*$", re.I)
 BACHELOR_MENTION = re.compile(r"bachelor|undergrad|\bb\.?s\b|\bb\.?a\b|\bb\.s\.|\bb\.a\.", re.I)
+# Programs for people other than students, e.g. DoD SkillBridge (for service members)
+NOT_STUDENT = re.compile(r"skill\s?bridge", re.I)
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 SIMPLIFY_SOFTWARE = {"Software", "Software Engineering"}
 PRIORITY = {"Cybersecurity": 0, "Robotics": 1, "Software Engineering": 2}
@@ -228,7 +230,7 @@ def simplify_rows():
         title, company, url = clean(x.get("title")), clean(x.get("company_name")), x.get("url")
         if not title or not company or not isinstance(url, str) or not url.startswith("http"):
             continue
-        if graduate_title(title):
+        if graduate_title(title) or NOT_STUDENT.search(title):
             continue
         category = category_for(title, x.get("category") in SIMPLIFY_SOFTWARE)
         if not category:
@@ -289,7 +291,7 @@ def jobright_rows(now):
             title, link = clean(m.group(1)), safe_url(m.group(2).split("?")[0])
             if OTHER_TERM.search(title):
                 continue  # not Summer 2027
-            if graduate_title(title):
+            if graduate_title(title) or NOT_STUDENT.search(title):
                 continue
             category = category_for(title, source == "Software-Engineer")
             if not category:
