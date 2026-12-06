@@ -41,3 +41,4 @@ One random fact per entry, collected over time.
 - 2026-12-04 17:14 — One in eight million people has progeria, a disease that causes people to grow faster than they age.
 - 2026-12-05 00:35 — During the chariot scene in "Ben Hur," a small red car can be seen in the distance.
 - 2026-12-05 02:08 — Over 60% of all those who marry get divorced.
+- 2026-12-06 04:59 — It's impossible to sneeze with your eyes open.

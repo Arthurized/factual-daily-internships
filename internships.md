@@ -36,3 +36,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-01 · **Cybersecurity** · Nightwing Intelligence Solutions — [Cyber Engineering Intern](https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293) · Greenville, SC · posted Nov 30 · via SimplifyJobs
 - 2026-12-05 · **Robotics** · Tesla — [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830) · Austin, TX · posted Dec 04 · via SimplifyJobs
 - 2026-12-05 · **Robotics** · Qualcomm — [AI/ML Research Intern - Autonomous Agents](https://qualcomm.eightfold.ai/careers/job/446722470696) · Markham, ON, Canada · posted Dec 03 · via SimplifyJobs
+- 2026-12-06 · **Cybersecurity** · UPS — [UPS Information Security Summer 2027 Internship - GA](https://jobright.ai/jobs/info/6a95e735f28891320e85ee78) · Atlanta, GA, United States · On Site · posted Dec 05 · via Jobright
