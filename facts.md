@@ -42,3 +42,4 @@ One random fact per entry, collected over time.
 - 2026-12-05 00:35 — During the chariot scene in "Ben Hur," a small red car can be seen in the distance.
 - 2026-12-05 02:08 — Over 60% of all those who marry get divorced.
 - 2026-12-06 04:59 — It's impossible to sneeze with your eyes open.
+- 2026-12-06 05:39 — Over 1000 birds a year die from smashing into windows!
