@@ -45,3 +45,4 @@ One random fact per entry, collected over time.
 - 2026-12-06 05:39 — Over 1000 birds a year die from smashing into windows!
 - 2026-12-06 06:45 — India has a Bill of Rights for cows.
 - 2026-12-06 07:39 — You spend 7 years of your life in the bathroom.
+- 2026-12-06 07:58 — Nevada is the driest state in the U.S.. Each year it averages 7.5 inches (19 cm) of rain.
