@@ -44,3 +44,4 @@ One random fact per entry, collected over time.
 - 2026-12-06 04:59 — It's impossible to sneeze with your eyes open.
 - 2026-12-06 05:39 — Over 1000 birds a year die from smashing into windows!
 - 2026-12-06 06:45 — India has a Bill of Rights for cows.
+- 2026-12-06 07:39 — You spend 7 years of your life in the bathroom.
