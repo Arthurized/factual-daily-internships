@@ -38,3 +38,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-05 · **Robotics** · Qualcomm — [AI/ML Research Intern - Autonomous Agents](https://qualcomm.eightfold.ai/careers/job/446722470696) · Markham, ON, Canada · posted Dec 03 · via SimplifyJobs
 - 2026-12-06 · **Cybersecurity** · UPS — [UPS Information Security Summer 2027 Internship - GA](https://jobright.ai/jobs/info/6a95e735f28891320e85ee78) · Atlanta, GA, United States · On Site · posted Dec 05 · via Jobright
 - 2026-12-06 · **Cybersecurity** · UPS — [UPS Information Security Summer 2027 Internship - NJ](https://jobright.ai/jobs/info/6a95e73a4c22023a07936c7f) · Mahwah, NJ, United States · On Site · posted Dec 05 · via Jobright
+- 2026-12-06 · **Cybersecurity** · UPS — [UPS Information Security Summer 2027 Internship - KY](https://jobright.ai/jobs/info/6a95e727c8763a3a87ffd0e6) · Louisville, KY, United States · On Site · posted Dec 05 · via Jobright
