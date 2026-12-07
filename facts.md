@@ -49,3 +49,4 @@ One random fact per entry, collected over time.
 - 2026-12-06 08:07 — President John F Kennedy could read 4 newspapers in 20 minutes.
 - 2026-12-07 03:34 — Fish that live more than 800 meters below the ocean surface don't have eyes.
 - 2026-12-07 04:46 — 40,000 Americans are injured by toilets each year.
+- 2026-12-07 05:32 — The first novel ever written on a typewriter is Tom Sawyer.
