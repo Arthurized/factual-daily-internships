@@ -47,3 +47,4 @@ One random fact per entry, collected over time.
 - 2026-12-06 07:39 — You spend 7 years of your life in the bathroom.
 - 2026-12-06 07:58 — Nevada is the driest state in the U.S.. Each year it averages 7.5 inches (19 cm) of rain.
 - 2026-12-06 08:07 — President John F Kennedy could read 4 newspapers in 20 minutes.
+- 2026-12-07 03:34 — Fish that live more than 800 meters below the ocean surface don't have eyes.
