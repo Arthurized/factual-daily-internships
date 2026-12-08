@@ -50,3 +50,4 @@ One random fact per entry, collected over time.
 - 2026-12-07 03:34 — Fish that live more than 800 meters below the ocean surface don't have eyes.
 - 2026-12-07 04:46 — 40,000 Americans are injured by toilets each year.
 - 2026-12-07 05:32 — The first novel ever written on a typewriter is Tom Sawyer.
+- 2026-12-08 05:54 — The citrus soda 7-UP was created in 1929; `7` was selected after the original 7-ounce containers and `UP` for the direction of the bubbles.
