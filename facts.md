@@ -63,3 +63,4 @@ One random fact per entry, collected over time.
 - 2026-12-09 03:38 — Maine is the only state (in USA) whose name is just one syllable.
 - 2026-12-09 03:39 — If you have three quarters, four dimes, and four pennies, you have $1.19, the largest amount of money in coins without being able to make change for a dollar.
 - 2026-12-09 03:57 — The Boston University Bridge (on Commonwealth Avenue, Boston, Massachusetts) is the only place in the world where a boat can sail under a train driving under a car driving under an airplane.
+- 2026-12-09 04:01 — Isaac Asimov is the only author to have a book in every Dewey-decimal category.
