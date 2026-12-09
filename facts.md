@@ -52,3 +52,4 @@ One random fact per entry, collected over time.
 - 2026-12-07 05:32 — The first novel ever written on a typewriter is Tom Sawyer.
 - 2026-12-08 05:54 — The citrus soda 7-UP was created in 1929; `7` was selected after the original 7-ounce containers and `UP` for the direction of the bubbles.
 - 2026-12-08 06:26 — The Nullarbor Plain of Australia covers 100,000 square miles (160,900 km) without a tree.
+- 2026-12-09 01:32 — Between 2 and 3 jockeys are killed each year in horse racing.
