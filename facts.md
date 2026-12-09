@@ -66,3 +66,4 @@ One random fact per entry, collected over time.
 - 2026-12-09 04:01 — Isaac Asimov is the only author to have a book in every Dewey-decimal category.
 - 2026-12-09 04:15 — Jim Morrison, of the 60's rock group The Doors, was the first rock star to be arrested on stage.
 - 2026-12-09 04:18 — The longest word in the English language, according to the Oxford English Dictionary, is: pneumonoultramicroscopicsilicovolcanoconiosis..
+- 2026-12-09 04:20 — Tehran is the most expensive city on earth.
