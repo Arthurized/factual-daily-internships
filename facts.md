@@ -59,3 +59,4 @@ One random fact per entry, collected over time.
 - 2026-12-09 02:49 — Each of us generates about 3.5 pounds of rubbish a day, most of it paper.
 - 2026-12-09 03:04 — Fictional/horror writer Stephen King sleeps with a nearby light on to calm his fear of the dark.
 - 2026-12-09 03:07 — `Stewardesses` is the longest word that is typed with only the left hand.
+- 2026-12-09 03:33 — Dogs and cats consume over $11 billion worth of pet food a year
