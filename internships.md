@@ -59,3 +59,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-09 · **Software Engineering** · Synopsys — [DME Intern](https://synopsys.avature.net/careers/JobDetail/19985) · Exton, PA · posted Dec 08 · via SimplifyJobs
 - 2026-12-09 · **Software Engineering** · Tesla — [Product Support Engineer Intern - Service Engineering](https://www.tesla.com/careers/search/job/292388) · Palo Alto, CA · posted Dec 08 · via SimplifyJobs
 - 2026-12-09 · **Software Engineering** · Tesla — [Automated Diagnostics Intern](https://www.tesla.com/careers/search/job/292511) · Palo Alto, CA · posted Dec 08 · via SimplifyJobs
+- 2026-12-09 · **Software Engineering** · Williams International — [Full Stack Developer Intern](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5) · Pontiac, MI · posted Dec 08 · via SimplifyJobs
