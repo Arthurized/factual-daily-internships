@@ -51,3 +51,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-09 · **Robotics** · Zipline — [Zip Motion Planning Intern](https://www.zipline.com/open-roles/7992001003?gh_jid=7992001003) · South SF · posted Sep 30 · via SimplifyJobs
 - 2026-12-09 · **Robotics** · Lunar Outpost — [Robotics Engineer Intern](https://lunaroutpost.bamboohr.com/careers/391/) · Golden, CO · posted Sep 15 · via SimplifyJobs
 - 2026-12-09 · **Robotics** · Oshkosh — [Autonomy Engineering Intern - Summer 2027](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320) · New Hudson, MI · posted Sep 14 · via SimplifyJobs
+- 2026-12-09 · **Robotics** · Skydio — [Autonomy Engineer Intern - Computer Vision / Deep Learning - Summer 2027](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9/application?embed=true) · San Mateo, CA · posted Sep 04 · via SimplifyJobs
