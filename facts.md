@@ -61,3 +61,4 @@ One random fact per entry, collected over time.
 - 2026-12-09 03:07 — `Stewardesses` is the longest word that is typed with only the left hand.
 - 2026-12-09 03:33 — Dogs and cats consume over $11 billion worth of pet food a year
 - 2026-12-09 03:38 — Maine is the only state (in USA) whose name is just one syllable.
+- 2026-12-09 03:39 — If you have three quarters, four dimes, and four pennies, you have $1.19, the largest amount of money in coins without being able to make change for a dollar.
