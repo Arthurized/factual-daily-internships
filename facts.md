@@ -74,3 +74,4 @@ One random fact per entry, collected over time.
 - 2026-12-10 05:23 — WWII fighter pilots in the South Pacific armed their airplanes while stationed with .50 caliber machine gun ammo belts measuring 27 feet before being loaded into the fuselage. If the pilots fired all their ammo at a target, he went through "the whole 9 yards", hence the term.
 - 2026-12-10 06:04 — Camels have three eyelids to protect themselves from blowing sand!
 - 2026-12-10 06:39 — If you yelled for 8 years, 7 months and 6 days, you will have produced enough sound energy to heat one cup of coffee.
+- 2026-12-10 06:43 — Hot water is heavier than cold.
