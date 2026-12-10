@@ -65,3 +65,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-09 · **Software Engineering** · Smartsheet — [Software Engineering Intern - Knowledge Graph Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) · Bellevue, WA · posted Dec 08 · via SimplifyJobs
 - 2026-12-09 · **Software Engineering** · Lucid Motors — [IT AI Engineering Intern](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) · Newark, CA · posted Dec 08 · via SimplifyJobs
 - 2026-12-09 · **Software Engineering** · Medpace — [Software Development Co-op](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) · Cincinnati, OH · posted Dec 08 · via SimplifyJobs
+- 2026-12-10 · **Cybersecurity** · Intuit — [Summer 2027: Software Engineering Intern - Cybersecurity](https://jobright.ai/jobs/info/6aa8278582e82a31997c4305) · Mountain View, CA, United States · Hybrid · posted Dec 09 · via Jobright

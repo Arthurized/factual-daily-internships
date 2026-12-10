@@ -70,3 +70,4 @@ One random fact per entry, collected over time.
 - 2026-12-09 04:31 — There is a seven letter word in the English language that contains ten words without rearranging any of its letters, "therein": the, there, he, in, rein, her, here, ere, therein, herein.
 - 2026-12-09 04:35 — There are 41,806 different spoken languages in the world today.
 - 2026-12-09 04:46 — The strongest muscle (Relative to size) in the body is the tongue.
+- 2026-12-10 05:03 — The thyroid cartilage is more commonly known as the adams apple.
