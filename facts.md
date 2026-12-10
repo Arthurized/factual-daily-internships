@@ -76,3 +76,4 @@ One random fact per entry, collected over time.
 - 2026-12-10 06:39 — If you yelled for 8 years, 7 months and 6 days, you will have produced enough sound energy to heat one cup of coffee.
 - 2026-12-10 06:43 — Hot water is heavier than cold.
 - 2026-12-10 07:36 — Slugs have four noses.
+- 2026-12-10 08:17 — There are only four words in the English language which end in "dous": tremendous, horrendous, stupendous, and hazardous.
