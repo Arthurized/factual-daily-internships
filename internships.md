@@ -72,3 +72,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-10 · **Software Engineering** · Waymo — [Software Engineer Intern - Multiple Teams](https://careers.withwaymo.com/jobs?gh_jid=8465430) · Mountain View, CA · posted Dec 09 · via SimplifyJobs
 - 2026-12-10 · **Software Engineering** · Smartsheet — [Software Engineer Intern - Agent Engineering](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) · Bellevue, WA · posted Dec 09 · via SimplifyJobs
 - 2026-12-10 · **Software Engineering** · Forward Networks — [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) · Santa Clara, CA · posted Dec 09 · via SimplifyJobs
+- 2026-12-10 · **Software Engineering** · Forward Networks — [Software Engineer Intern - Java - Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) · Santa Clara, CA · posted Dec 09 · via SimplifyJobs

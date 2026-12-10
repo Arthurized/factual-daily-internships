@@ -77,3 +77,4 @@ One random fact per entry, collected over time.
 - 2026-12-10 06:43 — Hot water is heavier than cold.
 - 2026-12-10 07:36 — Slugs have four noses.
 - 2026-12-10 08:17 — There are only four words in the English language which end in "dous": tremendous, horrendous, stupendous, and hazardous.
+- 2026-12-10 08:25 — Human thighbones are stronger than concrete.
