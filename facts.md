@@ -80,3 +80,4 @@ One random fact per entry, collected over time.
 - 2026-12-10 08:25 — Human thighbones are stronger than concrete.
 - 2026-12-11 11:43 — The amount of computer Memory required to run WordPerfect for Win95 is 8 times the amount needed aboard the space shuttle.
 - 2026-12-11 12:16 — Benjamin Franklin was the fifth in a series of the youngest son of the youngest son.
+- 2026-12-11 12:22 — Arabic numerals are not really Arabic; they were created in India.
