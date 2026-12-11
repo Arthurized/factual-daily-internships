@@ -82,3 +82,4 @@ One random fact per entry, collected over time.
 - 2026-12-11 12:16 — Benjamin Franklin was the fifth in a series of the youngest son of the youngest son.
 - 2026-12-11 12:22 — Arabic numerals are not really Arabic; they were created in India.
 - 2026-12-11 12:25 — Butte County, South Dakota is the geographical center of the U.S.
+- 2026-12-11 12:34 — Some individuals express concern sharing their soap, rightly so, considering 75% of all people wash from top to bottom.
