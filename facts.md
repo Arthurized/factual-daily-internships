@@ -89,3 +89,4 @@ One random fact per entry, collected over time.
 - 2026-12-11 14:34 — Larry Lewis ran the 100-yard dash in 17.8 seconds in 1969, thereby setting a new world`s record for runners in the 100-years-or-older class. He was 101.
 - 2026-12-12 04:16 — Porcupines can float in water.
 - 2026-12-12 05:36 — Icelanders consume more Coca-Cola per Capita than any other nation.
+- 2026-12-13 10:40 — Mozart wrote the nursery rhyme `twinkle, twinkle, little star` at the age of 5.
