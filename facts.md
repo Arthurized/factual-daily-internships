@@ -90,3 +90,4 @@ One random fact per entry, collected over time.
 - 2026-12-12 04:16 — Porcupines can float in water.
 - 2026-12-12 05:36 — Icelanders consume more Coca-Cola per Capita than any other nation.
 - 2026-12-13 10:40 — Mozart wrote the nursery rhyme `twinkle, twinkle, little star` at the age of 5.
+- 2026-12-13 10:40 — The average North American will eat 35,000 cookies during their life span.
