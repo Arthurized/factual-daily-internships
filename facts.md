@@ -92,3 +92,4 @@ One random fact per entry, collected over time.
 - 2026-12-13 10:40 — Mozart wrote the nursery rhyme `twinkle, twinkle, little star` at the age of 5.
 - 2026-12-13 10:40 — The average North American will eat 35,000 cookies during their life span.
 - 2026-12-14 00:59 — Crocodiles and alligators are surprisingly fast on land. Although they are rapid, they are not agile. So, if being chased by one, run in a zigzag line to lose him or her.
+- 2026-12-14 01:49 — Texas is also the only state that is allowed to fly its state flag at the same height as the U.S. flag.
