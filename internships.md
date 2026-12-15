@@ -89,3 +89,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-14 · **Cybersecurity** · The Clearing House — [Intern – Infrastructure, Windows & Unix Security Vulnerability Management](https://jobright.ai/jobs/info/6b1c544849b4975ff6bde373) · Winston-Salem, NC, United States · Hybrid · posted Dec 13 · via Jobright
 - 2026-12-14 · **Software Engineering** · The Clearing House — [Intern, RTP Tech](https://jobright.ai/jobs/info/6b1c5439f37a0e9d31bf6edf) · Winston-Salem, NC, United States · Hybrid · posted Dec 13 · via Jobright
 - 2026-12-15 · **Cybersecurity** · C.H. Robinson — [Cyber Security Internship 2027](https://jobright.ai/jobs/info/6ada6cb703d2da7528914ee2) · Eden Prairie, MN, United States · Remote · posted Dec 15 · via Jobright
+- 2026-12-15 · **Cybersecurity** · Hightower — [Cybersecurity Internship](https://jobright.ai/jobs/info/6b04c5af58147eafa2996214) · Chicago, IL, United States · On Site · posted Dec 15 · via Jobright
