@@ -95,3 +95,4 @@ One random fact per entry, collected over time.
 - 2026-12-14 01:49 — Texas is also the only state that is allowed to fly its state flag at the same height as the U.S. flag.
 - 2026-12-15 15:15 — The San Francisco Cable cars are the only mobile National Monuments
 - 2026-12-15 15:37 — The first toilet ever seen on television was on "Leave It to Beaver."
+- 2026-12-16 07:13 — The phrase "rule of thumb" is derived from an old English law, which stated that you couldn`t beat your wife with anything wider than your thumb.
