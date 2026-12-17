@@ -98,3 +98,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-17 · **Cybersecurity** · General Dynamics Mission Systems — [Cybersecurity Intern Engineer](https://jobright.ai/jobs/info/6b2322c4d650a1260a42b0cc) · Huntsville, AL, United States · On Site · posted Dec 16 · via Jobright
 - 2026-12-17 · **Robotics** · Cobot — [SWE Intern, Autonomy - Rising Senior](https://jobright.ai/jobs/info/6b21df697f1a1669054d40a6) · Santa Clara, CA, United States · On Site · posted Dec 15 · via Jobright
 - 2026-12-17 · **Robotics** · Cobot — [SWE Intern, Autonomy](https://jobright.ai/jobs/info/6b21dd003e9ec7da8310ee0b) · Santa Clara, CA, United States · On Site · posted Dec 15 · via Jobright
+- 2026-12-17 · **Robotics** · 7-Eleven — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · Irving, TX · posted Dec 14 · via SimplifyJobs
