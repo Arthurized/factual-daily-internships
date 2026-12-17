@@ -107,3 +107,4 @@ One random fact per entry, collected over time.
 - 2026-12-17 05:25 — The S in Harry S. Truman did not stand for anything.
 - 2026-12-17 05:26 — Insects outnumber humans 100,000,000 to one.
 - 2026-12-17 05:44 — Valentine Tapley from Pike County, Missouri grew chin whiskers attaining a length of twelve feet six inches from 1860 until his death 1910, protesting Abraham Lincoln`s election to the presidency.
+- 2026-12-17 05:54 — A word or sentence that is the same front and back (racecar, kayak) is called a “palindrome”.
