@@ -105,3 +105,4 @@ One random fact per entry, collected over time.
 - 2026-12-17 04:29 — The thumbnail grows the slowest, the middle nail the fastest, nearly 4 times faster than toenails.
 - 2026-12-17 04:33 — There is a hotel in Sweden built entirely out of ice; it is rebuilt every year.
 - 2026-12-17 05:25 — The S in Harry S. Truman did not stand for anything.
+- 2026-12-17 05:26 — Insects outnumber humans 100,000,000 to one.
