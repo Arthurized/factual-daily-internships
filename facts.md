@@ -100,3 +100,4 @@ One random fact per entry, collected over time.
 - 2026-12-17 03:34 — Bruce Lee was so fast that they had to slow the film down so you could see his moves.
 - 2026-12-17 04:15 — Eskimos have over 15 words for the English word of 'Snow'
 - 2026-12-17 04:26 — Hair is made from the same substance as fingernails.
+- 2026-12-17 04:27 — In 1980, a Las Vegas hospital suspended workers for betting on when patients would die.
