@@ -103,3 +103,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-17 · **Software Engineering** · Tesla — [Software Engineer Intern - Service Engineering Toolbox Team](https://www.tesla.com/careers/search/job/293239) · Palo Alto, CA · posted Dec 17 · via SimplifyJobs
 - 2026-12-17 · **Software Engineering** · Handshake — [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) · SF · posted Dec 17 · via SimplifyJobs
 - 2026-12-17 · **Software Engineering** · Synopsys — [S&D Design Intern - Computational Geometry](https://synopsys.avature.net/careers/JobDetail/20125) · Boulder, CO · posted Dec 16 · via SimplifyJobs
+- 2026-12-17 · **Software Engineering** · Figure — [Middleware Intern](https://job-boards.greenhouse.io/figureai/jobs/4736967006) · San Jose, CA · posted Dec 16 · via SimplifyJobs
