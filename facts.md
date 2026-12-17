@@ -102,3 +102,4 @@ One random fact per entry, collected over time.
 - 2026-12-17 04:26 — Hair is made from the same substance as fingernails.
 - 2026-12-17 04:27 — In 1980, a Las Vegas hospital suspended workers for betting on when patients would die.
 - 2026-12-17 04:29 — There are more psychoanalysts per capita in Buenos Aires than any other place in the world.
+- 2026-12-17 04:29 — The thumbnail grows the slowest, the middle nail the fastest, nearly 4 times faster than toenails.

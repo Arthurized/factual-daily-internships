@@ -97,3 +97,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-17 · **Cybersecurity** · State Street — [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://jobright.ai/jobs/info/6b231403a6f00505d4e65cb8) · Quincy, MA, United States · On Site · posted Dec 16 · via Jobright
 - 2026-12-17 · **Cybersecurity** · General Dynamics Mission Systems — [Cybersecurity Intern Engineer](https://jobright.ai/jobs/info/6b2322c4d650a1260a42b0cc) · Huntsville, AL, United States · On Site · posted Dec 16 · via Jobright
 - 2026-12-17 · **Robotics** · Cobot — [SWE Intern, Autonomy - Rising Senior](https://jobright.ai/jobs/info/6b21df697f1a1669054d40a6) · Santa Clara, CA, United States · On Site · posted Dec 15 · via Jobright
+- 2026-12-17 · **Robotics** · Cobot — [SWE Intern, Autonomy](https://jobright.ai/jobs/info/6b21dd003e9ec7da8310ee0b) · Santa Clara, CA, United States · On Site · posted Dec 15 · via Jobright
