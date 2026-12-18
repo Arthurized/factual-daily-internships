@@ -106,3 +106,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-17 · **Software Engineering** · Figure — [Middleware Intern](https://job-boards.greenhouse.io/figureai/jobs/4736967006) · San Jose, CA · posted Dec 16 · via SimplifyJobs
 - 2026-12-17 · **Software Engineering** · Smartsheet — [Software Engineer Intern - Create, Onboarding & Learning Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) · Bellevue, WA · posted Dec 16 · via SimplifyJobs
 - 2026-12-17 · **Software Engineering** · Schneider Electric — [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) · Irvine, CA · posted Dec 16 · via SimplifyJobs
+- 2026-12-18 · **Cybersecurity** · Zachry Group — [Cyber Security Specialist I - Intern](https://jobright.ai/jobs/info/6aa148e62f936e4a53dab057) · Stonington, CT, United States · On Site · posted Dec 17 · via Jobright
