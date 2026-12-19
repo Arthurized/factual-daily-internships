@@ -113,3 +113,4 @@ One random fact per entry, collected over time.
 - 2026-12-17 06:54 — There were always 56 curls in Shirley Temple`s hair.
 - 2026-12-18 01:27 — 1 in 8 Americans has worked at a McDonalds restaurant.
 - 2026-12-19 01:42 — The `Golden Arches` of fast food chain McDonalds is more recognized worldwide than the religious cross of Christianity.
+- 2026-12-19 02:29 — Lightning strikes the earth about 8 million times a day.
