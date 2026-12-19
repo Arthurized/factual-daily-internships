@@ -110,3 +110,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-19 · **Cybersecurity** · Ambiq — [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) · Austin, TX · posted Dec 18 · via SimplifyJobs
 - 2026-12-19 · **Cybersecurity** · Constellation Insurance, Inc. — [Information Security Co-Op](https://jobright.ai/jobs/info/6b25a3366b78cb6383706d36) · Cincinnati, OH, United States · Remote · posted Dec 18 · via Jobright
 - 2026-12-19 · **Robotics** · Tesla — [Software Engineer Intern - Robotaxi Experience](https://www.tesla.com/careers/search/job/293427) · Palo Alto, CA · posted Dec 18 · via SimplifyJobs
+- 2026-12-19 · **Robotics** · Tesla — [Internship, Software Engineer, Robotaxi Experience (Summer 2027)](https://jobright.ai/jobs/info/6b2599af14df4cb6e63c5bc2) · Palo Alto, CA, United States · On Site · posted Dec 18 · via Jobright
