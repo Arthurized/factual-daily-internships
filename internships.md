@@ -107,3 +107,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-17 · **Software Engineering** · Smartsheet — [Software Engineer Intern - Create, Onboarding & Learning Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) · Bellevue, WA · posted Dec 16 · via SimplifyJobs
 - 2026-12-17 · **Software Engineering** · Schneider Electric — [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) · Irvine, CA · posted Dec 16 · via SimplifyJobs
 - 2026-12-18 · **Cybersecurity** · Zachry Group — [Cyber Security Specialist I - Intern](https://jobright.ai/jobs/info/6aa148e62f936e4a53dab057) · Stonington, CT, United States · On Site · posted Dec 17 · via Jobright
+- 2026-12-19 · **Cybersecurity** · Ambiq — [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) · Austin, TX · posted Dec 18 · via SimplifyJobs
