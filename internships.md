@@ -112,3 +112,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-19 · **Robotics** · Tesla — [Software Engineer Intern - Robotaxi Experience](https://www.tesla.com/careers/search/job/293427) · Palo Alto, CA · posted Dec 18 · via SimplifyJobs
 - 2026-12-19 · **Robotics** · Tesla — [Internship, Software Engineer, Robotaxi Experience (Summer 2027)](https://jobright.ai/jobs/info/6b2599af14df4cb6e63c5bc2) · Palo Alto, CA, United States · On Site · posted Dec 18 · via Jobright
 - 2026-12-19 · **Robotics** · Rivian — [Software Engineer Intern - AI Platform, Autonomy](https://careers.rivian.com/jobs/37339?icims=1&lang=en-us) · Palo Alto, CA · posted Nov 20 · via SimplifyJobs
+- 2026-12-19 · **Robotics** · Beta Technologies — [Software – Controls & Autonomy Intern](https://job-boards.greenhouse.io/summer2027/jobs/4399941009) · South Burlington, VT · posted Sep 30 · via SimplifyJobs
