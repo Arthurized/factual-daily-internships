@@ -118,3 +118,4 @@ One random fact per entry, collected over time.
 - 2026-12-19 03:07 — The first female guest host of "Saturday Night Live" was Candace Bergen.
 - 2026-12-19 04:51 — It's against the law to burp, or sneeze in a church in Nebraska, USA.
 - 2026-12-19 05:29 — Charlie Chaplin once won third prize in a Charlie Chaplin look-alike contest.
+- 2026-12-20 04:06 — Every time you lick a stamp, you're consuming 1/10 of a calorie.
