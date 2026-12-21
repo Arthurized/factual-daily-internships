@@ -115,3 +115,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-19 · **Robotics** · Beta Technologies — [Software – Controls & Autonomy Intern](https://job-boards.greenhouse.io/summer2027/jobs/4399941009) · South Burlington, VT · posted Sep 30 · via SimplifyJobs
 - 2026-12-20 · **Software Engineering** · EntropyDB — [Frontend Engineer (Intern)](https://jobright.ai/jobs/info/6b26f9cf8adab3bec560eeb8) · United States · On Site · posted Dec 19 · via Jobright
 - 2026-12-21 · **Robotics** · moss — [Perception Engineer](https://jobright.ai/jobs/info/6af6c3c5d0eefb7d11b87ab9) · San Francisco, CA, United States · On Site · posted Dec 20 · via Jobright
+- 2026-12-21 · **Robotics** · ASML — [Internship – Mechatronics Engineer](https://jobright.ai/jobs/info/6aee95a7676e3f91d3268cb0) · Wilton, CT, United States · On Site · posted Dec 20 · via Jobright
