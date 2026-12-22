@@ -117,3 +117,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-21 · **Robotics** · moss — [Perception Engineer](https://jobright.ai/jobs/info/6af6c3c5d0eefb7d11b87ab9) · San Francisco, CA, United States · On Site · posted Dec 20 · via Jobright
 - 2026-12-21 · **Robotics** · ASML — [Internship – Mechatronics Engineer](https://jobright.ai/jobs/info/6aee95a7676e3f91d3268cb0) · Wilton, CT, United States · On Site · posted Dec 20 · via Jobright
 - 2026-12-22 · **Cybersecurity** · TikTok — [Backend Software Engineer Intern (TikTok-Privacy and Security) - 2027 Summer](https://jobright.ai/jobs/info/6a701a25f5953013637f7272) · San Jose, CA, United States · On Site · posted Dec 21 · via Jobright
+- 2026-12-22 · **Cybersecurity** · Precision Drilling — [SAP Basis & Security - Intern](https://jobright.ai/jobs/info/6b28e79214df4cb6e63ce3de) · Calgary, AB, Canada · On Site · posted Dec 21 · via Jobright
