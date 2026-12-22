@@ -121,3 +121,4 @@ One random fact per entry, collected over time.
 - 2026-12-20 04:06 — Every time you lick a stamp, you're consuming 1/10 of a calorie.
 - 2026-12-21 01:42 — There are 1,792 steps in the Eiffel Tower
 - 2026-12-21 03:26 — Ants closely resemble human manners: When they wake, they stretch & appear to yawn in a human manner before taking up the tasks of the day.
+- 2026-12-22 07:37 — A horse can look forward with one eye and back with the other.
