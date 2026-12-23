@@ -125,3 +125,4 @@ One random fact per entry, collected over time.
 - 2026-12-22 07:58 — The largest taxi fleet in the world is found in Mexico City. The city boasts a fleet of over 60,000 taxis.
 - 2026-12-23 01:24 — Coconuts kill about 150 people each year. That’s more than sharks.
 - 2026-12-23 03:05 — The odds of being born male are about 51.2%, according to census.
+- 2026-12-23 04:24 — In England, the Speaker of the House is not allowed to speak.
