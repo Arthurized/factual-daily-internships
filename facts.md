@@ -128,3 +128,4 @@ One random fact per entry, collected over time.
 - 2026-12-23 04:24 — In England, the Speaker of the House is not allowed to speak.
 - 2026-12-23 04:25 — Q is the only letter in the alphabet that does not appear in the name of any of the United States!
 - 2026-12-24 02:26 — Human thigh bones are stronger than concrete.
+- 2026-12-24 04:53 — There were 240 pedestrian fatalities in New York City in 1994.
