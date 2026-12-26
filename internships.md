@@ -127,3 +127,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-25 · **Cybersecurity** · Motorola Solutions — [Cyber Security - 2027 Summer Internship (Chicago Hybrid)](https://jobright.ai/jobs/info/6b10a657277b2b5c22f48955) · Chicago, IL, United States · Hybrid · posted Dec 24 · via Jobright
 - 2026-12-25 · **Cybersecurity** · Encore — [IT Security Intern – Summer 2027](https://jobright.ai/jobs/info/6af3ceee80020ca3a8979242) · Coppell, TX, United States · On Site · posted Dec 24 · via Jobright
 - 2026-12-26 · **Cybersecurity** · Lockheed Martin — [Cyber Software Engineer Intern - Space](https://lockheedmartin.eightfold.ai/careers/job/996477642584) · Herndon, VA · posted Dec 25 · via SimplifyJobs
+- 2026-12-26 · **Cybersecurity** · Siemens — [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) · Remote in USA · posted Dec 25 · via SimplifyJobs
