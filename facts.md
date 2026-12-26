@@ -139,3 +139,4 @@ One random fact per entry, collected over time.
 - 2026-12-26 03:49 — The longest word comprised of one row on the keyboard is: TYPEWRITER
 - 2026-12-26 04:00 — CBS` "60 Minutes" is the only TV show without a theme song/music.
 - 2026-12-26 04:17 — 315 entries in Webster’s 1996 dictionary were misspelled.
+- 2026-12-26 04:29 — Nepal is the only country that has a non-rectangular flag. It is also asymmetrical.
