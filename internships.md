@@ -138,3 +138,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-26 · **Software Engineering** · Lockheed Martin — [Software Engineer Intern - Technical, Space](https://lockheedmartin.eightfold.ai/careers/job/996477645556) · Herndon, VA · posted Dec 25 · via SimplifyJobs
 - 2026-12-26 · **Software Engineering** · Lockheed Martin — [Software Engineer Intern - Space](https://lockheedmartin.eightfold.ai/careers/job/996477854794) · Littleton, CO · posted Dec 25 · via SimplifyJobs
 - 2026-12-26 · **Software Engineering** · Lockheed Martin — [Software Engineer Intern - RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478761923) · Orlando, FL · posted Dec 25 · via SimplifyJobs
+- 2026-12-27 · **Cybersecurity** · Navy Federal Credit Union — [Summer Associate Internship (Information Security Analyst)](https://jobright.ai/jobs/info/6aa1631b0ffb3d4fea6b481d) · Vienna, VA, United States · Hybrid · posted Dec 26 · via Jobright
