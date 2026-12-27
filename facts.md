@@ -150,3 +150,4 @@ One random fact per entry, collected over time.
 - 2026-12-27 04:36 — It's illegal to spit on the sidewalk in Norfolk, Virginia.
 - 2026-12-27 04:55 — Cephalacaudal recapitulation is the reason our extremities develop faster than the rest of us.
 - 2026-12-27 05:07 — On average, people fear spiders more than they do death.
+- 2026-12-27 05:13 — Hannibal had only one eye after getting a disease while attacking Rome.
