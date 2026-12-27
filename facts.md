@@ -151,3 +151,4 @@ One random fact per entry, collected over time.
 - 2026-12-27 04:55 — Cephalacaudal recapitulation is the reason our extremities develop faster than the rest of us.
 - 2026-12-27 05:07 — On average, people fear spiders more than they do death.
 - 2026-12-27 05:13 — Hannibal had only one eye after getting a disease while attacking Rome.
+- 2026-12-27 05:24 — The human brain uses the same amount of energy as a 10-watt light bulb
