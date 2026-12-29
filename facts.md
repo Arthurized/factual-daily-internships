@@ -163,3 +163,4 @@ One random fact per entry, collected over time.
 - 2026-12-29 04:36 — 166,875,000,000 pieces of mail are delivered each year in the US
 - 2026-12-29 04:44 — In the United States, a pound of potato chips costs two hundred times more than a pound of potatoes.
 - 2026-12-29 05:33 — On a Canadian two-dollar bill, the American flag is flying over the Parliament Building.
+- 2026-12-29 07:02 — Firehouses have circular stairways originating from the old days when the engines were pulled by horses. The horses were stabled on the ground floor and figured out how to walk up straight staircases.
