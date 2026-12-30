@@ -165,3 +165,4 @@ Cybersecurity, Robotics and Software Engineering internships, collected from Sim
 - 2026-12-30 · **Cybersecurity** · Wellmark Blue Cross and Blue Shield — [Security Analyst Internship](https://jobright.ai/jobs/info/6b3439568c97ce6de2978d9a) · Des Moines, IA, United States · Hybrid · posted Dec 29 · via Jobright
 - 2026-12-30 · **Cybersecurity** · Allegiant — [Intern, Safety and Security - Summer 2027](https://jobright.ai/jobs/info/6b22dc8d93b485be5434247e) · Las Vegas, NV, United States · On Site · posted Dec 29 · via Jobright
 - 2026-12-30 · **Software Engineering** · Loop — [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) · Chicago, IL · posted Dec 29 · via SimplifyJobs
+- 2026-12-30 · **Software Engineering** · Sharp Electronics — [AI & Automation Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) · Montvale, NJ · posted Dec 29 · via SimplifyJobs
