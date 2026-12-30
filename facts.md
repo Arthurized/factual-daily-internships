@@ -167,3 +167,4 @@ One random fact per entry, collected over time.
 - 2026-12-29 07:04 — South Dakota is the only U.S state which shares no letters with the name of it`s capital
 - 2026-12-29 07:35 — The average human brain has about 100 billion nerve cells.
 - 2026-12-30 01:35 — It costs more to buy a new car today in the United States than it cost Christopher Columbus to equip and undertake three voyages to and from the New World.
+- 2026-12-30 04:28 — There are more donut shops in Canada per capita than any other country.
