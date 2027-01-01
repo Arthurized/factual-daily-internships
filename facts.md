@@ -183,3 +183,4 @@ One random fact per entry, collected over time.
 - 2027-01-01 04:36 — Bats always turn left when exiting a cave
 - 2027-01-01 05:20 — Yo-yos were used as weapons by warriors in the Philippines in the 16th century.
 - 2027-01-01 05:27 — The average chocolate bar has 8 insects' legs in it.
+- 2027-01-01 05:35 — Men can read smaller print than women; women can hear better.
