@@ -172,3 +172,4 @@ One random fact per entry, collected over time.
 - 2026-12-30 04:45 — Of all the words in the English language, the word 'set' has the most definitions!
 - 2026-12-30 05:32 — The average chocolate bar has 8 insects’ legs melted into it.
 - 2026-12-31 06:00 — Kelsey Grammar sings and plays the piano for the theme song of Fraiser.
+- 2027-01-01 01:46 — An ostrich`s eye is bigger than its brain.
