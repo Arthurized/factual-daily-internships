@@ -176,3 +176,4 @@ One random fact per entry, collected over time.
 - 2027-01-01 01:53 — A shark is the only fish that can blink with both eyes.
 - 2027-01-01 02:10 — Lawn darts are illegal in Canada.
 - 2027-01-01 02:34 — Most collect calls are made on father`s day.
+- 2027-01-01 03:00 — Most lipstick contains fish scales.
