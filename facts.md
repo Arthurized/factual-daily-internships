@@ -178,3 +178,4 @@ One random fact per entry, collected over time.
 - 2027-01-01 02:34 — Most collect calls are made on father`s day.
 - 2027-01-01 03:00 — Most lipstick contains fish scales.
 - 2027-01-01 03:08 — Ingrown toenails are hereditary.
+- 2027-01-01 03:24 — Van Gogh only sold one painting when he was alive.
