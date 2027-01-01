@@ -179,3 +179,4 @@ One random fact per entry, collected over time.
 - 2027-01-01 03:00 — Most lipstick contains fish scales.
 - 2027-01-01 03:08 — Ingrown toenails are hereditary.
 - 2027-01-01 03:24 — Van Gogh only sold one painting when he was alive.
+- 2027-01-01 04:22 — The penguin is the only bird that can’t fly but can swim.
