@@ -181,3 +181,4 @@ One random fact per entry, collected over time.
 - 2027-01-01 03:24 — Van Gogh only sold one painting when he was alive.
 - 2027-01-01 04:22 — The penguin is the only bird that can’t fly but can swim.
 - 2027-01-01 04:36 — Bats always turn left when exiting a cave
+- 2027-01-01 05:20 — Yo-yos were used as weapons by warriors in the Philippines in the 16th century.
