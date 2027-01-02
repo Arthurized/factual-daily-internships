@@ -185,3 +185,4 @@ One random fact per entry, collected over time.
 - 2027-01-01 05:27 — The average chocolate bar has 8 insects' legs in it.
 - 2027-01-01 05:35 — Men can read smaller print than women; women can hear better.
 - 2027-01-02 01:00 — Daffy Duck`s middle name is "Dumas"
+- 2027-01-02 02:27 — For some time Frederic Chopin, the composer and pianist, wore a beard on only one side of his face, explaining: "It does not matter, my audience sees only my right side."
