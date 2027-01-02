@@ -187,3 +187,4 @@ One random fact per entry, collected over time.
 - 2027-01-02 01:00 — Daffy Duck`s middle name is "Dumas"
 - 2027-01-02 02:27 — For some time Frederic Chopin, the composer and pianist, wore a beard on only one side of his face, explaining: "It does not matter, my audience sees only my right side."
 - 2027-01-02 03:02 — John Lennon`s first girlfriend was named Thelma Pickles.
+- 2027-01-02 03:09 — Mercury is the only planet whose orbit is coplanar with its equator.
